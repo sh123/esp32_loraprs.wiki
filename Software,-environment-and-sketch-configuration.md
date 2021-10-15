@@ -23,7 +23,7 @@
   - lora coding rate `cfg.LoraCodingRate`, 7
   - lora output power `cfg.LoraPower`, 20 (max 20 dBm ~ 100mW, change to lower value if needed)
   - sync word `cfg.LoraSync`, 0x34
-- consider minimum decode level based on on BW + SF and required throughput ![alt text](images/bandwidth_vs_sf.jpg)
+- consider minimum decode level based on on BW + SF and required throughput ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/bandwidth_vs_sf.jpg)
 - uses LoRa **built-in checksum** calculation to drop broken packets
 
 # Frequency drift and calibration
