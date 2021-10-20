@@ -12,11 +12,11 @@
 
 ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/lora_settings.png)
 
-- Select codec2 mode
+- Select Codec2 mode
 
 ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/codecmode.png)
 
-- Make sure your RF speed is larger than Codec2 mode speed, also UV-meter and S-meter are available in this case. S-meter is indicates signal level above which receptions is possible for given LoRa parameters.
+- Make sure your RF speed is larger than Codec2 mode speed, also S-meter is available with enabled extensions and S-meter indicates signal level above which receptions is possible for given LoRa parameters with bold text.
 
 ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/rf_vs_c2.png)
 
