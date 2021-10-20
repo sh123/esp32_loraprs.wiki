@@ -8,3 +8,13 @@
 - Select appropriate LoRa modem settings, such as frequency, bandwidth, spread factor
 
 ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/lora_settings.png)
+
+- Select codec2 mode
+
+![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/codecmode.png)
+
+- Make sure your RF speed is larger than Codec2 mode speed
+
+![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/rf_vs_c2.png)
+
+- Alternatively, all LoRa options could be set to default values in `config.h`, so they will be set immediately after reboot
