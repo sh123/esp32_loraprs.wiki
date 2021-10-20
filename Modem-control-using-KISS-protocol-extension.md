@@ -1,5 +1,5 @@
 When `EnableKissExtensions` configuration parameter is set to `true` modem will be able to handle 
-- SetHardware KISS command 6 for setting modem parameters
+- SetHardware KISS command 6 for setting modem parameters, note, that it is not compatible with classical KISS format
 - will send event about signal level with KISS command 7
 - reboot when command 8 is received
 
