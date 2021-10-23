@@ -8,16 +8,16 @@
 | Lora | LoraSync | 0x34 | Sync word |
 | Lora | LoraPower | CFG_LORA_PWR | Module output power in dBm |
 | Lora | LoraEnableCrc | CFG_LORA_ENABLE_CRC | `true` - enable CRC check, `false` - disable CRC check |
-| Lora | LoraPinSs | CFG_LORA_PIN_SS | |
-| Lora | LoraPinRst | CFG_LORA_PIN_RST | |
-| Lora | LoraPinDio0 | CFG_LORA_PIN_DIO0 | |
-| Lora | LoraPinDio1 | CFG_LORA_PIN_DIO1 | |
-| Lora | LoraUseIsr | CFG_LORA_USE_ISR | |
-| Lora | LoraUseCad | CFG_LORA_USE_CAD | |
-| APRS | AprsHost | "rotate.aprs2.net"  | |
-| APRS | AprsPort | 14580  | |
-| APRS | AprsLogin | CFG_APRS_LOGIN  | |
-| APRS | AprsPass | CFG_APRS_PASS  | |
+| Lora | LoraPinSs | CFG_LORA_PIN_SS | SS/CS module pin number |
+| Lora | LoraPinRst | CFG_LORA_PIN_RST | RST module pin number |
+| Lora | LoraPinDio0 | CFG_LORA_PIN_DIO0 | DIO0 module pin number |
+| Lora | LoraPinDio1 | CFG_LORA_PIN_DIO1 | DIO1 module pin number |
+| Lora | LoraUseIsr | CFG_LORA_USE_ISR | `true` - enable ISR for RX, `false` - use polling (only for arduino-LoRa library) |
+| Lora | LoraUseCad | CFG_LORA_USE_CAD | `true` - enable carrier sense (only for RadioLib library), `false` - disable carrier sense |
+| APRS | AprsHost | "rotate.aprs2.net"  | APRS-IS host |
+| APRS | AprsPort | 14580  | APRS-IS port |
+| APRS | AprsLogin | CFG_APRS_LOGIN  | Your callsign for APRS-IS login |
+| APRS | AprsPass | CFG_APRS_PASS  | Your callsign passphrase for APRS-IS login |
 | APRS | AprsFilter | CFG_APRS_FILTER | |
 | APRS | AprsRawBeacon | CFG_APRS_RAW_BKN | |
 | APRS | AprsRawBeaconPeriodMinutes | 20  | |
