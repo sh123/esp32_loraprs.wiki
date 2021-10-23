@@ -1,7 +1,7 @@
 ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/diagram.png)
 
 # Description
-Amateur radio ESP32 based LoRa KISS Bluetooth/BLE/USB/TCPIP modem + APRS-IS RX/TX iGate server over WiFI + digipeater + Codec2 DV modem (in conjunction with Android application)
+Amateur radio ESP32 based LoRa *KISS Bluetooth/BLE/USB/TCPIP modem* + *APRS-IS RX/TX iGate* over home WiFI + *digipeater* + *Codec2 DV modem* (in conjunction with Android application)
 
 # Modes of operations
 - **Normal/Client mode**, activated when `cfg.IsClientMode/CFG_IS_CLIENT_MODE` is set to `true`
