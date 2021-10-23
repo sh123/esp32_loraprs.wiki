@@ -4,10 +4,10 @@
 | LoRa | LoraFreq | CFG_LORA_FREQ | LoRa module frequency in Hz |
 | LoRa | LoraBw | CFG_LORA_BW | LoRa module bandwidth in Hz|
 | LoRa | LoraSf | CFG_LORA_SF | Spreading factor from 6 up to 12 |
-| Lora | LoraCodingRate | CFG_LORA_CR | |
-| Lora | LoraSync | 0x34 | |
-| Lora | LoraPower | CFG_LORA_PWR | |
-| Lora | LoraEnableCrc | CFG_LORA_ENABLE_CRC | |
+| Lora | LoraCodingRate | CFG_LORA_CR | Coding rate from 5 up to 8|
+| Lora | LoraSync | 0x34 | Sync word |
+| Lora | LoraPower | CFG_LORA_PWR | Module output power in dBm |
+| Lora | LoraEnableCrc | CFG_LORA_ENABLE_CRC | `true` - enable CRC check, `false` - disable CRC check |
 | Lora | LoraPinSs | CFG_LORA_PIN_SS | |
 | Lora | LoraPinRst | CFG_LORA_PIN_RST | |
 | Lora | LoraPinDio0 | CFG_LORA_PIN_DIO0 | |
