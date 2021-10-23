@@ -1,2 +1,2 @@
-| Config name | config.h name | Description|
-|-------------|---------------|------------|
+| Category | Config name | config.h name | Description |
+|----------|-------------|---------------|-------------|
