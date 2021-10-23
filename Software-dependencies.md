@@ -5,3 +5,4 @@ Install via libraries:
   - RadioLib library (use github master version): https://github.com/jgromes/RadioLib
 - Arduino Timer library: https://github.com/contrem/arduino-timer
 - CircularBuffer library: https://github.com/rlogiacco/CircularBuffer
+- DebugLog library: https://github.com/hideakitai/DebugLog
