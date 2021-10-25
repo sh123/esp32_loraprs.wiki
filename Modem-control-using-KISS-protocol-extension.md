@@ -1,3 +1,6 @@
+![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/radio_config.png)
+![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/s_meter.png)
+
 When `cfg.EnableKissExtensions/CFG_KISS_EXTENSIONS` configuration parameter is set to `true` modem will be able to handle 
 - **SetHardware KISS command 6** for setting modem parameters, note, that it is not compatible with classical KISS format
 - will send event about signal level with **KISS command 7**
