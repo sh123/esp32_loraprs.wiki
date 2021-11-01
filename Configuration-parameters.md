@@ -10,8 +10,8 @@
 | LoRa | LoraEnableCrc | CFG_LORA_ENABLE_CRC | `true` - enable CRC check, `false` - disable CRC check |
 | LoRa | LoraPinSs | CFG_LORA_PIN_SS | SS/CS module pin number |
 | LoRa | LoraPinRst | CFG_LORA_PIN_RST | RST module pin number |
-| LoRa | LoraPinDio0 | CFG_LORA_PIN_DIO0 | DIO0 module pin number |
-| LoRa | LoraPinDio1 | CFG_LORA_PIN_DIO1 | DIO1 module pin number |
+| LoRa | LoraPinA | CFG_LORA_PIN_A | SX127x - set to DIO0, SX126x - set to DIO1 |
+| LoRa | LoraPinB | CFG_LORA_PIN_B | SX127x - set to DIO1, SX126X - set to BUSY |
 | LoRa | LoraUseIsr | CFG_LORA_USE_ISR | `true` - enable ISR for RX, `false` - use polling (only for arduino-LoRa library) |
 | LoRa | LoraUseCad | CFG_LORA_USE_CAD | `true` - enable carrier sense (only for RadioLib library), `false` - disable carrier sense |
 | APRS | AprsHost | "rotate.aprs2.net"  | APRS-IS host |
