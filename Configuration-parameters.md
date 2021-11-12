@@ -1,5 +1,6 @@
 | Category | Config name | config.h name | Description |
 |----------|-------------|---------------|-------------|
+| General | LogLevel | CFG_LOG_LEVEL | One of LogDebug library levels (DebugLogLevel::LVL_INFO default, set to DebugLogLevel::LVL_TRACE for sent/received data logging) |
 | General | IsClientMode | CFG_IS_CLIENT_MODE | `true` - enable normal/client mode, `false` - run in APRS iGate mode |
 | LoRa | LoraFreq | CFG_LORA_FREQ | LoRa module frequency in Hz |
 | LoRa | LoraBw | CFG_LORA_BW | LoRa module bandwidth in Hz|
@@ -12,7 +13,7 @@
 | LoRa | LoraPinRst | CFG_LORA_PIN_RST | RST module pin number |
 | LoRa | LoraPinA | CFG_LORA_PIN_A | SX127x - set to DIO0, SX126x - set to DIO1 |
 | LoRa | LoraPinB | CFG_LORA_PIN_B | SX127x - set to DIO1, SX126X - set to BUSY |
-| LoRa | LoraUseIsr | CFG_LORA_USE_ISR | `true` - enable ISR for RX, `false` - use polling (only for arduino-LoRa library) |
+| LoRa | LoraUseIsr | CFG_LORA_USE_ISR | `true` - enable data reading in ISR, `false` - use polling or separate task (use when ISR is crashing or receive does not work) |
 | LoRa | LoraUseCad | CFG_LORA_USE_CAD | `true` - enable carrier sense (only for RadioLib library), `false` - disable carrier sense |
 | APRS | AprsHost | "rotate.aprs2.net"  | APRS-IS host |
 | APRS | AprsPort | 14580  | APRS-IS port |
