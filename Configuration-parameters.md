@@ -19,7 +19,7 @@
 | APRS | AprsPort | 14580  | APRS-IS port |
 | APRS | AprsLogin | CFG_APRS_LOGIN  | Your callsign for APRS-IS login |
 | APRS | AprsPass | CFG_APRS_PASS  | Your callsign key for APRS-IS login |
-| APRS | AprsFilter | CFG_APRS_FILTER | APRS-IS incoming packet filter when running in iGate TX capable mode |
+| APRS | AprsFilter | CFG_APRS_FILTER | APRS-IS incoming packet filter when running in iGate TX capable mode, see [APRS-IS specification](http://www.aprs-is.net/javAPRSFilter.aspx) for supported formats, multiple filters are space separated|
 | APRS | AprsRawBeacon | CFG_APRS_RAW_BKN | Raw APRS beacon |
 | APRS | AprsRawBeaconPeriodMinutes | 20  | Raw APRS beacon transmission period |
 | APRS | EnableSignalReport | true | Signal report will be added to the comment sent to APRS-IS |
