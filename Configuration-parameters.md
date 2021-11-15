@@ -1,4 +1,4 @@
-| Category | Config name | config.h name | Description |
+| Category | Dynamic param name | Compile time config.h param name | Description |
 |----------|-------------|---------------|-------------|
 | Static | | USE_RADIOLIB | RadioLib is used when defined, otherwise arduino-LoRa library is used |
 | Static | | USE_SX126X | SX126X module group is used when defined, otherwise SX127X module group is used |
