@@ -11,7 +11,7 @@
 | LoRa | LoraCodingRate | CFG_LORA_CR | Coding rate from 5 up to 8|
 | LoRa | LoraSync | CFG_LORA_SYNC | Sync word |
 | LoRa | LoraPower | CFG_LORA_PWR | Module output power in dBm |
-| LoRa | LoraCrc | CFG_LORA_ENABLE_CRC | 0 - disable CRC, 1 - 1 byte, 2 - 2 bytes |
+| LoRa | LoraCrc | CFG_LORA_CRC | 0 - disable CRC, 1 - 1 byte, 2 - 2 bytes |
 | LoRa | LoRaExplicit | CFG_LORA_EXPLICIT | `true` - explicit header mode, `false` - implicit header mode (always `false` for SF6)
 | LoRa | LoraPinSs | CFG_LORA_PIN_SS | SS/CS module pin number |
 | LoRa | LoraPinRst | CFG_LORA_PIN_RST | RST module pin number |
