@@ -9,8 +9,8 @@
 | LoRa | LoraBw | CFG_LORA_BW | LoRa module bandwidth in Hz|
 | LoRa | LoraSf | CFG_LORA_SF | Spreading factor from 6 up to 12 |
 | LoRa | LoraCodingRate | CFG_LORA_CR | Coding rate from 5 up to 8|
-| LoRa | LoraSync | CFG_LORA_SYNC | Sync word |
-| LoRa | LoraPower | CFG_LORA_PWR | Module output power in dBm |
+| LoRa | LoraSync | CFG_LORA_SYNC | Sync word (usually 0x12 or 0x34) |
+| LoRa | LoraPower | CFG_LORA_PWR | Module output power in dBm (without external amplifier gain!) |
 | LoRa | LoraCrc | CFG_LORA_CRC | 0 - disable CRC, 1 - 1 byte, 2 - 2 bytes |
 | LoRa | LoRaExplicit | CFG_LORA_EXPLICIT | `true` - explicit header mode, `false` - implicit header mode (always `false` for SF6)
 | LoRa | LoraPinSs | CFG_LORA_PIN_SS | SS/CS module pin number |
