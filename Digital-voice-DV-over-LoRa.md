@@ -4,6 +4,8 @@
 
 - Power on the modem from power bank, computer USB port or phone USB OTG port
 
+- Make sure config option `CFG_KISS_EXTENSIONS` is set to `true`
+
 - Go to application settings into KISS section and "Enable Extensions"
 
 ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/enable_extensions.png)
