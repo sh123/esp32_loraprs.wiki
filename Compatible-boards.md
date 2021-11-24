@@ -1,5 +1,7 @@
 # Intro
-All work was done on ESP32-WROOM with custom made **RA-01**/**SX1278** **E22-400M30S**/**SX1268** LoRa board, Arduino Board is "ESP32 Dev Module". 
+All work was done on ESP32-WROOM with custom made dual module **RA-01**/**SX1278**, **E22-400M30S**/**SX1268** LoRa board.
+
+Arduino Board is "ESP32 Dev Module". 
 
 Prototype development board schematics is available at https://github.com/sh123/lora_tracker.
 
