@@ -22,4 +22,4 @@
 
 ![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/rf_vs_c2.png)
 
-- Alternatively, all LoRa options could be set to default values in `config.h`, so they will be set immediately after reboot
+- Alternatively, all LoRa options could be set to default values in `config.h`, so they will be set immediately after reboot, but S-meter will not be visible
