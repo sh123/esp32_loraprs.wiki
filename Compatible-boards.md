@@ -5,7 +5,8 @@ Arduino Board is "ESP32 Dev Module".
 
 Prototype development board schematics is available at https://github.com/sh123/lora_tracker.
 
-![Board](https://github.com/sh123/lora_tracker/blob/master/images/board.png)
+![Board](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/board.jpg)
+![Board](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/device.jpg)
 
 # Supported LoRa and other module types
 If using **RadioLib** then supported modules - modules, which are supported by [RadioLib](https://github.com/jgromes/RadioLib/wiki/Modules):
