@@ -1,8 +1,9 @@
+Install via board manager:
+- Arduino ESP32 (search for esp32): https://github.com/espressif/arduino-esp32
+  - Use latest 2.0.5+ version, if board manager does not list it then update "Additional boards manager URL" to https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json 
+
 Install via libraries:
-- Arduino ESP32 library: https://github.com/espressif/arduino-esp32
-- LoRa library, RadioLib selection is done by using `USE_RADIOLIB` flag in the sketch:
-  - RadioLib library (&#x26A0; use github master version): https://github.com/jgromes/RadioLib
-  - or LoRa Arduino library: https://github.com/sandeepmistry/arduino-LoRa
+- RadioLib library: https://github.com/jgromes/RadioLib
 - Arduino Timer library: https://github.com/contrem/arduino-timer
 - CircularBuffer library: https://github.com/rlogiacco/CircularBuffer
 - DebugLog library: https://github.com/hideakitai/DebugLog
