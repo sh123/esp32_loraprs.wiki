@@ -1,4 +1,4 @@
-![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/diagram.png)
+![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/extras/images/diagram.png)
 
 # Description
 Amateur radio ESP32 based LoRa **KISS Bluetooth/BLE/USB/TCPIP modem** + **APRS-IS RX/TX iGate** over home WiFI + 
