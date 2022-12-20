@@ -49,3 +49,6 @@
 | PTT | PttPin | CFG_PTT_PIN | Relay control pinout |
 | PTT | PttTxDelayMs | CFG_PTT_TX_DELAY_MS | How much to wait before relay switching on and transmission startup |
 | PTT | PttTxTailMs | CFG_PTT_TX_TAIL_MS | How much to wait after transmission completion before switching off the relay |
+| KISS | TlmEnable | CFG_TLM_ENABLE | Enable modem telemetry |
+| KISS | TlmBatMonPin | CFG_TLM_BAT_MON_PIN | Battery monitor ADC pin |
+| KISS | TlmBatMonCal | CFG_TLM_BAT_MON_CAL | Battery voltage calibration correction value (float, volts) |
