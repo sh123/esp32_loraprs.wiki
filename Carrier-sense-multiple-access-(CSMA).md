@@ -1,4 +1,4 @@
-![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/images/csma.png)
+![alt text](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/extras/images/csma.png)
 
 - Carrier detection is used when sketch is built based on RadioLib library with `USE_RADIOLIB` flag
  - Also, additional flag `cfg.LoraUseCad/CFG_LORA_USE_CAD`) must be set to `true`
