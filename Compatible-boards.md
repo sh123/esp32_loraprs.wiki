@@ -5,7 +5,7 @@ Arduino Board is "ESP32 Dev Module".
 
 Prototype development board schematics is available at https://github.com/sh123/lora_tracker.
 
-&#x26A0; **ESP32 socket on the devboard is for narrow ESP32 boards, such as NodeMCU-32S!**
+&#x26A0; **ESP32 socket on the devboard is for narrow ESP32 boards (22mm socket width), such as NodeMCU-32S, usually without labels! There are ESP32 boards with wider 25mm socket, these won't fit into the default devboard.**
 
 ![Board](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/extras/images/board.png)
 ![Device](https://raw.githubusercontent.com/sh123/esp32_loraprs/master/extras/images/device.png)
