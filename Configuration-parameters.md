@@ -22,8 +22,7 @@
 | LoRa | LoraUseCad | CFG_LORA_USE_CAD | `true` - enable carrier sense (only for RadioLib library), `false` - disable carrier sense |
 | FSK | FskBitRate | CFG_FSK_BIT_RATE | FSK bit rate in kHz, e.g. `4.8` |
 | FSK | FskFreqDev | CFG_FSK_FREQ_DEV | FSK frequency deviation in kHz, e.g. `1.2` |
-| FSK | FskRxBw | CFG_FSK_RX_BW | FSK bandwidth in kHz, one of `4.8, 5.8, 7.3, 9.7, 11.7, 14.6, 19.5, 23.4, 29.3, 39.0, 46.9, 58.6, 
-              78.2, 93.8, 117.3, 156.2, 187.2, 234.3, 312.0, 373.0, 467.0` |
+| FSK | FskRxBw | CFG_FSK_RX_BW | FSK bandwidth in kHz, one of `4.8, 5.8, 7.3, 9.7, 11.7, 14.6, 19.5, 23.4, 29.3, 39.0, 46.9, 58.6, 78.2, 93.8, 117.3, 156.2, 187.2, 234.3, 312.0, 373.0, 467.0` |
 | APRS | AprsHost | "rotate.aprs2.net"  | APRS-IS host |
 | APRS | AprsPort | 14580  | APRS-IS port |
 | APRS | AprsLogin | CFG_APRS_LOGIN  | Your callsign for APRS-IS login |
