@@ -4,13 +4,13 @@
 | Compile time | | MODULE_NAME | RadioLib module name, see https://github.com/jgromes/RadioLib/wiki/Modules |
 | General | LogLevel | CFG_LOG_LEVEL | One of LogDebug library levels (`DebugLogLevel::LVL_INFO` default, set to `DebugLogLevel::LVL_TRACE` for sent/received data logging, set to `DebugLogLevel::LVL_NONE` to disable USB serial logging) |
 | General | IsClientMode | CFG_IS_CLIENT_MODE | `true` - enable normal/client mode, `false` - run in APRS iGate mode |
-| LoRa | LoraFreqRx | CFG_LORA_FREQ_RX | LoRa module RX frequency in Hz |
-| LoRa | LoraFreqTx | CFG_LORA_FREQ_TX | LoRa module TX frequency in Hz (set to different values for split operation) |
+| LoRa/FSK | LoraFreqRx | CFG_LORA_FREQ_RX | LoRa module RX frequency in Hz |
+| LoRa/FSK | LoraFreqTx | CFG_LORA_FREQ_TX | LoRa module TX frequency in Hz (set to different values for split operation) |
+| LoRa/FSK | LoraPower | CFG_LORA_PWR | Module output power in dBm (without external amplifier gain!) |
 | LoRa | LoraBw | CFG_LORA_BW | LoRa module bandwidth in Hz|
 | LoRa | LoraSf | CFG_LORA_SF | Spreading factor from 6 up to 12 |
 | LoRa | LoraCodingRate | CFG_LORA_CR | Coding rate from 5 up to 8|
 | LoRa | LoraSync | CFG_LORA_SYNC | Sync word (usually 0x12 or 0x34) |
-| LoRa | LoraPower | CFG_LORA_PWR | Module output power in dBm (without external amplifier gain!) |
 | LoRa | LoraCrc | CFG_LORA_CRC | 0 - disable CRC, 1 - 1 byte, 2 - 2 bytes |
 | LoRa | LoRaExplicit | CFG_LORA_EXPLICIT | `true` - explicit header mode, `false` - implicit header mode (always `false` for SF6)
 | LoRa | LoraPinSs | CFG_LORA_PIN_SS | SS/CS module pin number |
@@ -20,6 +20,10 @@
 | LoRa | LoraPinSwitchRx | CFG_LORA_PIN_RXEN | SX127x - not used, SX126X - set to RXEN pin |
 | LoRa | LoraPinSwitchTx | CFG_LORA_PIN_TXEN | SX127x - not used, SX126X - set to TXEN pin |
 | LoRa | LoraUseCad | CFG_LORA_USE_CAD | `true` - enable carrier sense (only for RadioLib library), `false` - disable carrier sense |
+| FSK | FskBitRate | CFG_FSK_BIT_RATE | FSK bit rate in kHz, e.g. `4.8` |
+| FSK | FskFreqDev | CFG_FSK_FREQ_DEV | FSK frequency deviation in kHz, e.g. `1.2` |
+| FSK | FskRxBw | CFG_FSK_RX_BW | FSK bandwidth in kHz, one of `4.8, 5.8, 7.3, 9.7, 11.7, 14.6, 19.5, 23.4, 29.3, 39.0, 46.9, 58.6, 
+              78.2, 93.8, 117.3, 156.2, 187.2, 234.3, 312.0, 373.0, 467.0` |
 | APRS | AprsHost | "rotate.aprs2.net"  | APRS-IS host |
 | APRS | AprsPort | 14580  | APRS-IS port |
 | APRS | AprsLogin | CFG_APRS_LOGIN  | Your callsign for APRS-IS login |
